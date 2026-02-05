@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Foodic.Domain\Foodic.Domain.csproj" />
+    <ProjectReference Include="..\Foodic.Repositories\Foodic.Repositories.csproj" />
+    <ProjectReference Include="..\Foodic.Shared\Foodic.Shared.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,16 @@
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\bin\Debug\net10.0\Foodic.Domain.deps.json
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\bin\Debug\net10.0\Foodic.Domain.dll
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\bin\Debug\net10.0\Foodic.Domain.pdb
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\bin\Debug\net10.0\Foodic.Shared.dll
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\bin\Debug\net10.0\Foodic.Shared.pdb
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\obj\Debug\net10.0\Foodic.Domain.csproj.AssemblyReference.cache
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\obj\Debug\net10.0\Foodic.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\obj\Debug\net10.0\Foodic.Domain.AssemblyInfoInputs.cache
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\obj\Debug\net10.0\Foodic.Domain.AssemblyInfo.cs
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\obj\Debug\net10.0\Foodic.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\obj\Debug\net10.0\Foodic.Domain.sourcelink.json
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\obj\Debug\net10.0\Foodic.D.F363CBBE.Up2Date
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\obj\Debug\net10.0\Foodic.Domain.dll
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\obj\Debug\net10.0\refint\Foodic.Domain.dll
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\obj\Debug\net10.0\Foodic.Domain.pdb
+C:\Users\Hager Tarek Anter\Desktop\tsk-tapio\Foodic.Domain\obj\Debug\net10.0\ref\Foodic.Domain.dll
